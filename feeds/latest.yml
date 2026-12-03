@@ -1,12 +1,12 @@
-version: 2.5.9
+version: 2.6.0
 files:
   - url: >-
-      https://github.com/manoranjan-5562/kultworks-updates/releases/download/v2.5.9/KultWorks-Setup-2.5.9-main.exe
+      https://github.com/manoranjan-5562/kultworks-updates/releases/download/v2.6.0/KultWorks-Setup-2.6.0-main.exe
     sha512: >-
-      j0oSiXo9le5oxLXusCDHNikHNh+SGcYaPuuwf9+CsOUgYzshRsqrsUAgvde/BlPu2VgjL/ubnd2P0bQb63yjhw==
-    size: 122265654
+      /qIWt2KgYAP0k82nCTqRIZ/k87p7d0M/6gqXhWGSIQjf1OVcNOAosjIkkgeGJETZBHdIGyWrAxGzgbLk8EaZ9Q==
+    size: 122265811
 path: >-
-  https://github.com/manoranjan-5562/kultworks-updates/releases/download/v2.5.9/KultWorks-Setup-2.5.9-main.exe
+  https://github.com/manoranjan-5562/kultworks-updates/releases/download/v2.6.0/KultWorks-Setup-2.6.0-main.exe
 sha512: >-
-  j0oSiXo9le5oxLXusCDHNikHNh+SGcYaPuuwf9+CsOUgYzshRsqrsUAgvde/BlPu2VgjL/ubnd2P0bQb63yjhw==
-releaseDate: '2026-12-02T08:40:52.160Z'
+  /qIWt2KgYAP0k82nCTqRIZ/k87p7d0M/6gqXhWGSIQjf1OVcNOAosjIkkgeGJETZBHdIGyWrAxGzgbLk8EaZ9Q==
+releaseDate: '2026-12-03T09:08:55.128Z'
